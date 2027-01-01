@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4F8EF7</color>
+    <color name="primary_dark">#3A72D6</color>
+    <color name="primary_container">#E3EDFF</color>
+    <color name="secondary">#6D5DF6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#8A94A6</color>
+    <color name="text">#1F2937</color>
+    <color name="bg">#F4F6FB</color>
+    <color name="line">#E8ECF3</color>
+
+    <color name="green">#34C77B</color>
+    <color name="orange">#F59E0B</color>
+    <color name="red">#EF5350</color>
+
+    <color name="bmi_low">#4F8EF7</color>
+    <color name="bmi_normal">#34C77B</color>
+    <color name="bmi_high">#F59E0B</color>
+    <color name="bmi_obese">#EF5350</color>
+
+    <color name="ic_launcher_background">#4F8EF7</color>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">体重打卡</string>
+    <string name="nav_home">打卡</string>
+    <string name="nav_chart">趋势</string>
+    <string name="nav_history">记录</string>
+</resources>
